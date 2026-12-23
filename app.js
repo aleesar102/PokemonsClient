@@ -27,7 +27,7 @@ fetch(url)
     .then(data => {
 
         console.log(data);
-
+        printType(data.types[0].type.name);
         message.textContent = "";
 
         displayPokemon(data);
