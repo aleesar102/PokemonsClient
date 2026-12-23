@@ -58,3 +58,15 @@ function displayPokemon(pokemon) {
         </div>
     `;
 }
+
+function printType(type) {
+    if (type === "water") {
+        console.log("%cWATER", "color: blue");
+    }
+    else if (type === "fire") {
+        console.log("%cFIRE", "color: orange");
+    }
+    else {
+        console.log(type);
+    }
+}
